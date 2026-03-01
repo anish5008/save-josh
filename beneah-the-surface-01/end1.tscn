@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bp4ism0072ntq"]
+
+[ext_resource type="Texture2D" uid="uid://bgy27jujkl8r4" path="res://JoshHearts.png" id="1_pkd1e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aqitk"]
+size = Vector2(135, 154)
+
+[node name="Area2D" type="Area2D" unique_id=428451095]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1091302486]
+position = Vector2(182, 131)
+texture = ExtResource("1_pkd1e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=544315249]
+position = Vector2(179, 114)
+shape = SubResource("RectangleShape2D_aqitk")
